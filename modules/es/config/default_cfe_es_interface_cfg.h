@@ -120,7 +120,9 @@
 **      Currently only CFE_ES_CrcType_16_ARC is supported (see brief in CFE_ES_CrcType_Enum
 **      definition in cfe_es_api_typedefs.h)
 */
+#ifndef CFE_MISSION_ES_DEFAULT_CRC
 #define CFE_MISSION_ES_DEFAULT_CRC CFE_ES_CrcType_16_ARC
+#endif
 
 /**
 **  \cfeescfg Maximum Length of Full CDS Name in messages
